@@ -4,8 +4,8 @@
 Smart Expense Tracker and Monthly Report
 
 ## Student Name and Roll Number
-- **Student Name:** [Enter student name]
-- **Roll Number:** [Enter roll number]
+- **Student Name:** B. Adbhutha
+- **Roll Number:** 23211A0533
 
 ## Project Description
 The Smart Expense Tracker and Monthly Report is a menu-driven Python application for recording and analyzing personal income and expenses. It stores transaction details in a SQLite database and provides tools to add, view, edit, and delete transactions. The application can calculate monthly income, expenses, and balance; group expenses by category; set a monthly budget; generate charts; and import or export transaction data through CSV files.
