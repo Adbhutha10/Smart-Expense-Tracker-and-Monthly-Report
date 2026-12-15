@@ -1,0 +1,10 @@
+id,date,type,category,amount,description
+1,2026-10-01,income,Salary,15000.0,Stipend
+2,2026-10-05,expense,Food,2500.0,Meals
+3,2026-10-10,expense,Travel,1200.0,Bus
+4,2026-11-01,income,Salary,15000.0,Stipend
+5,2026-11-05,expense,Rent,4000.0,Room
+6,2026-11-10,expense,Food,3000.0,Meals
+7,2026-11-15,expense,Travel,1500.0,Transport
+8,2026-11-20,expense,Shopping,1000.0,Clothes
+9,2026-11-22,expense,Education,500.0,Books

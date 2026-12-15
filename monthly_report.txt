@@ -1,0 +1,12 @@
+Month: 2026-11
+Income: INR 15000.00
+Expenses: INR 10000.00
+Balance: INR 5000.00
+Category-wise expenses:
+category
+Education     500.0
+Food         3000.0
+Rent         4000.0
+Shopping     1000.0
+Travel       1500.0
+Budget: INR 9000.00 | WARNING: Budget exceeded

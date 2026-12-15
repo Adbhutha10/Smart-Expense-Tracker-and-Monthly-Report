@@ -1,0 +1,13 @@
+test_category (test_main.Tests.test_category) ... ok
+test_crud (test_main.Tests.test_crud) ... ok
+test_date (test_main.Tests.test_date) ... ok
+test_empty (test_main.Tests.test_empty) ... ok
+test_missing (test_main.Tests.test_missing) ... ok
+test_negative (test_main.Tests.test_negative) ... ok
+test_report (test_main.Tests.test_report) ... ok
+test_zero (test_main.Tests.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.012s
+
+OK
